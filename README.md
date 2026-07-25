@@ -28,3 +28,9 @@ Welcome to my data analytics portfolio! This repository contains a collection of
 
 ## 🚀 How to Explore
 Feel free to click on any `.ipynb` notebook file above to view the complete code, visualizations, and step-by-step business insights.
+
+### 3. 🏥 Hospital Patient Health Analytics
+- **Description:** Developed a pure Python data pipeline to clean and monitor messy hospital admission records without using external libraries.
+- **Skills Used:** String data cleaning (`.strip().title()`), custom tracking algorithms, multi-condition logic parsing.
+- **Key Insight:** Built automated tracking alerts for critical oxygen dips (<90%) and mapped local active admissions in the Delhi region.
+
