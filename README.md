@@ -34,3 +34,76 @@ Feel free to click on any `.ipynb` notebook file above to view the complete code
 - **Skills Used:** String data cleaning (`.strip().title()`), custom tracking algorithms, multi-condition logic parsing.
 - **Key Insight:** Built automated tracking alerts for critical oxygen dips (<90%) and mapped local active admissions in the Delhi region.
 
+
+📊 Data Analytics Portfolio Repository
+
+Welcome to my Data Analytics Portfolio! This repository showcases my end-to-end data analytics projects using Python, SQL, Excel, and data visualization. Each project focuses on solving real business problems through data cleaning, exploratory data analysis (EDA), and actionable business insights.
+
+---
+
+# 🛠️ Skills & Tools
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SQL (PostgreSQL)
+- Excel
+- Git & GitHub
+- Jupyter Notebook
+
+---
+
+# 📁 Projects
+
+## 1. 🛒 Superstore Sales Analysis
+
+### Project Overview
+Analyzed the Sample Superstore dataset to identify sales trends, customer behavior, product performance, regional performance, and profitability.
+
+### Skills Used
+- Data Cleaning
+- Feature Engineering
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Business Insights
+- Time Series Analysis
+
+### Key Analysis
+- Sales & Profit Analysis
+- Customer Analysis
+- Product Analysis
+- Category Analysis
+- Region & State Analysis
+- Monthly & Quarterly Sales Trends
+- Correlation Analysis
+
+### Visualizations
+- Sales by Category
+- Profit by Category
+- Sales by Region
+- Monthly Sales Trend
+- Monthly Profit Trend
+- Top Products
+- Scatter Plot
+- Histogram
+- Box Plot
+- Correlation Heatmap
+
+### Business Insights
+- Technology generated the highest sales and profit.
+- West region achieved the highest revenue.
+- California was the top-performing state.
+- November recorded the highest sales.
+- Q4 generated the highest revenue.
+
+### Business Recommendations
+- Increase inventory for Technology products.
+- Expand marketing in the West region.
+- Improve low-performing products.
+- Optimize discount strategy.
+- Prepare inventory before the festive season.
+
+---
+
